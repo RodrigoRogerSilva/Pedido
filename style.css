@@ -1,0 +1,120 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: "Paprika", system-ui;
+}
+
+button {
+  background-color: green;
+  padding: 10px 20px;
+  margin: 10px;
+  border: transparent;
+  border-radius: 15px;
+  color: wheat;
+  font-size: 16px;
+  cursor: pointer;
+  position: relative;
+}
+
+.button {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  padding: 12px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+
+  animation: pulse 2s infinite;
+  transition: 0.3s;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0px rgba(255,255,255,0.3);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255,255,255,0.6);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0px rgba(255,255,255,0.3);
+  }
+}
+
+.fundo1{
+  margin: 0;
+  height: 100vh;
+
+  background: linear-gradient(270deg, #001a33, #004c99, #66ccff);
+
+  background-size: 600% 600%;
+  animation: blueFlow 12s ease infinite;
+
+  color: white;
+}
+
+@keyframes blueFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+body.pag2 {
+  margin: 0;
+  height: 100vh;
+
+  background: linear-gradient(270deg, #0077ff, #8a2be2, #001f3f);
+
+  background-size: 600% 600%;
+  animation: gradientMove 10s ease infinite;
+
+  color: white;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+} 
+
+#nao{
+    background: red;
+}
+
+#coracao {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 200px;
+
+  opacity: 0;
+  transform: scale(0.5);
+
+  pointer-events: none;
+  transition: 0.5s ease;
+}
